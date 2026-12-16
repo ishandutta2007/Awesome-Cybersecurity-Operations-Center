@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[CrowdStrike Falcon](https://crowdstrike.com)**  
-
-  Cloud-native XDR, EDR, and Next-Gen SIEM platform unifying lightweight endpoint sensors, identity threat detection, cloud security, and managed threat hunting (`Falcon OverWatch`).
-
-
-
-- **[Wiz](https://wiz.io)**  
-
-  Cloud-Native Application Protection Platform (CNAPP) providing agentless multi-cloud visibility, attack-path graph analysis, vulnerability prioritization, and eBPF runtime defense.
-
-
-
-- **[Palo Alto Networks (Prisma Cloud & Cortex XSIAM)](https://paloaltonetworks.com)**  
-
-  Enterprise autonomous SOC and CNAPP suite combining AI-driven SIEM/SOAR automation (`Cortex XSIAM`) with full-lifecycle code-to-cloud security (`Prisma Cloud`).
-
-
-
-- **[Microsoft Defender XDR & Microsoft Sentinel](https://microsoft.com)**  
-
-  Unified cloud SIEM and XDR suite correlating endpoint, identity, email, and multi-cloud telemetry with Security Copilot automated investigation workflows.
-
-
-
-- **[Cloudflare Cyber Security Center (Cloudflare One & WAF)](https://cloudflare.com)**  
-
-  Global edge security operations console uniting DDoS mitigation, Web Application Firewall (WAF), Zero Trust Network Access (ZTNA), and real-time bot/threat analytics.
-
-
-
-- **[SentinelOne Singularity](https://sentinelone.com)**  
-
-  Autonomous AI-powered XDR and SIEM platform delivering real-time endpoint, cloud workload, and identity protection with automated rollback remediation.
-
-
-
-- **[Splunk Enterprise Security (Cisco)](https://splunk.com)**  
-
-  Industry-standard enterprise SIEM and SOAR platform powered by SPL analytics, risk-based alerting (RBA), and thousands of security technology add-ons.
-
-
-
-- **[Datadog Cloud Security](https://datadoghq.com)**  
-
-  Unified observability and security operations suite combining Cloud SIEM, eBPF Workload Security, CSPM, and Application Vulnerability Management in one platform.
-
-
-
-- **[Tenable One](https://tenable.com)**  
-
-  Exposure management and vulnerability intelligence platform unifying Nessus scanning, cloud security posture, Active Directory security, and cyber risk quantification.
-
-
-
-- **[Rapid7 InsightIDR & InsightVM](https://rapid7.com)**  
-
-  Cloud SIEM, XDR, and vulnerability risk management suite built for streamlined SOC threat detection, user behavior analytics (UEBA), and automated response.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Microsoft Defender XDR & Microsoft Sentinel](https://microsoft.com)** | Unified cloud SIEM and XDR suite correlating endpoint, identity, email, and multi-cloud telemetry with Security Copilot automated investigation workflows. | Sentinel: $4.30/GB pay-as-you-go (or $161.25/day for 50 GB/day commitment); Defender XDR bundled in M365 E5 ($57/user/mo). | 31-day free trial for Sentinel (first 10 GB/day waived, max 20 workspaces/tenant); 30-day free trial for M365 E5/Defender. | $214B+ FY26 Microsoft Cloud revenue |
+| **[Splunk Enterprise Security (Cisco)](https://splunk.com)** | Industry-standard enterprise SIEM and SOAR platform powered by SPL analytics, risk-based alerting (RBA), and thousands of security technology add-ons. | Core Splunk starts ~$2,000+/GB/day/yr (5–9 GB/day) plus ES add-on (roughly 2x core cost). | 14-day free trial for Splunk Cloud; 60-day free trial for self-hosted Splunk Enterprise (ES trial via sales). | $53B–$57B/yr Cisco revenue (Splunk acquired for $28B; ~$4B/yr) |
+| **[Palo Alto Networks (Prisma Cloud & Cortex XSIAM)](https://paloaltonetworks.com)** | Enterprise autonomous SOC and CNAPP suite combining AI-driven SIEM/SOAR automation (`Cortex XSIAM`) with full-lifecycle code-to-cloud security (`Prisma Cloud`). | Prisma Cloud: ~$25,000+/yr (credit-based); Cortex XSIAM: enterprise quote per GB/day or endpoint. | No self-serve free tier; guided Proof of Concept (PoC) evaluations (typically 14–30 days) via sales. | $11.48B FY26 revenue |
+| **[CrowdStrike Falcon](https://crowdstrike.com)** | Cloud-native XDR, EDR, and Next-Gen SIEM platform unifying lightweight endpoint sensors, identity threat detection, cloud security, and managed threat hunting (`Falcon OverWatch`). | Falcon Go: $7.99/device/mo ($59.99/device/yr); Falcon Pro: $14.99/device/mo; Falcon Enterprise: $19.99/device/mo. | 15-day free trial (core modules: NGAV, Device Control, Mobile; no credit card required). | $4.81B FY26 revenue |
+| **[Datadog Cloud Security](https://datadoghq.com)** | Unified observability and security operations suite combining Cloud SIEM, eBPF Workload Security, CSPM, and Application Vulnerability Management in one platform. | Cloud SIEM: $5.00 per 1M analyzed events (annual) + $0.10/GB log ingestion + $15/host/mo (Infra Pro). | 14-day free trial (full access to Cloud SIEM, CSPM, and Infrastructure; no credit card required). | ~$4.51B FY26E revenue (~$40B+ market cap) |
+| **[Cloudflare Cyber Security Center (Cloudflare One & WAF)](https://cloudflare.com)** | Global edge security operations console uniting DDoS mitigation, Web Application Firewall (WAF), Zero Trust Network Access (ZTNA), and real-time bot/threat analytics. | WAF Pro: $20/mo/domain; Cloudflare One: $7/user/mo (pay-as-you-go). | Free forever: WAF ($0/mo, 5 custom rules, 1 rate-limit rule); Cloudflare One ($0/mo up to 50 users, 24h log retention, 150k DNS queries/seat/mo). | ~$2.5B+ FY26 TTM revenue ($2.17B FY25) |
+| **[Tenable One](https://tenable.com)** | Exposure management and vulnerability intelligence platform unifying Nessus scanning, cloud security posture, Active Directory security, and cyber risk quantification. | Core VM starts ~$37/asset/yr (~$3,700/yr for 100 assets); Tenable One suites start ~$25,000+/yr. | 30-day free trial for cloud-based Vulnerability Management / Web App Scanning. | ~$1.06B TTM revenue (~$5B market cap) |
+| **[Wiz](https://wiz.io)** | Cloud-Native Application Protection Platform (CNAPP) providing agentless multi-cloud visibility, attack-path graph analysis, vulnerability prioritization, and eBPF runtime defense. | Entry-level plans start ~$24,000–$25,000/yr (typically ~100 cloud workloads). | 14-day free trial (full agentless deployment and risk-graph access via sales/cloud marketplace). | >$1.0B ARR (acquired by Alphabet for ~$29.5B–$32B in 2026) |
+| **[SentinelOne Singularity](https://sentinelone.com)** | Autonomous AI-powered XDR and SIEM platform delivering real-time endpoint, cloud workload, and identity protection with automated rollback remediation. | Singularity Complete: $179.99/endpoint/yr (5–100 workstations); Commercial: $229.99/endpoint/yr. | No self-serve free tier; 14-to-30-day PoC evaluation trials available via sales or MSSP partners. | $1.00B FY26 revenue |
+| **[Rapid7 InsightIDR & InsightVM](https://rapid7.com)** | Cloud SIEM, XDR, and vulnerability risk management suite built for streamlined SOC threat detection, user behavior analytics (UEBA), and automated response. | InsightVM: ~$1.62–$1.93/asset/mo (500-asset min, ~$9,720/yr); InsightIDR: ~$5.89/asset/mo (500-asset min). | 14-to-30-day free trial for InsightVM and InsightIDR (via registration/sales). | ~$842M FY26E revenue ($860M FY25) |
 
 
 
