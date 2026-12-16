@@ -1,46 +1,49 @@
-# Awesome-Cybersecurity-Operations-Center
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cybersecurity Operations Center Banner" width="100%" />
+</p>
 
-## Top Cybersecurity Operations Center (SOC) Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%44-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cybersecurity-Operations-Center/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cybersecurity-Operations-Center?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cybersecurity-Operations-Center/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Cybersecurity-Operations-Center?style=flat-square&color=blue" alt="Last Commit" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cybersecurity-Operations-Center/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🛡️ Awesome Cybersecurity Operations Center (SOC)
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on SIEM, XDR/EDR, SOAR Incident Response, CNAPP/CSPM Cloud Security, Vulnerability Management & Network Threat Detection*  
+> **The definitive curated directory of SaaS Security Platforms & Open-Source SOC Tools for SIEM, XDR/EDR, SOAR Incident Response, CNAPP/CSPM Cloud Security, Vulnerability Management, Threat Intelligence & Network Threat Detection (NDR/WAF).**
 
 **Last updated: December 2026**
 
+This repository tracks notable **enterprise SaaS platforms** and **open-source GitHub projects** for **Cybersecurity Operations Centers (SOC)**, **Blue Teams**, and **SecOps Engineers**. These tools centralize real-time security telemetry across endpoints, cloud workloads, Kubernetes, identities, networks, and edge WAFs—enabling SOC analysts and incident responders to detect intrusions, hunt threats, automate SOAR playbooks, remediate CVEs, and enforce Zero Trust posture across hybrid infrastructure.
 
+**Keywords:** `Cybersecurity Operations Center`, `SOC Tools`, `SIEM`, `XDR`, `EDR`, `SOAR`, `CNAPP`, `CSPM`, `Threat Hunting`, `Incident Response`, `DFIR`, `Blue Team`, `Open Source Security`, `Wazuh`, `Trivy`, `CrowdStrike`, `Wiz`, `Microsoft Sentinel`.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Cybersecurity Operations Centers (SOC)**. These tools centralize real-time security telemetry across endpoints, cloud workloads, networks, and edge WAFs—enabling SOC analysts and incident responders to detect intrusions, hunt threats, automate SOAR playbooks, remediate vulnerabilities, and enforce zero-trust posture across hybrid infrastructure.
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites or repositories.
 
+---
 
+## 📑 Table of Contents
 
-**Examples** include Cloudflare Cyber Security Center, Wiz, CrowdStrike Falcon, Palo Alto Prisma Cloud, SentinelOne, Microsoft Defender, Rapid7, Tenable, Splunk Enterprise Security, and Datadog Cloud Security (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for unified SIEM/XDR & endpoint detection (`Wazuh`, `Velociraptor`, `OSSEC`, `osquery`), SOAR & incident case management (`TheHive & Cortex`, `Shuffle`, `DFIR-IRIS`), cloud security posture & runtime defense (`Falco`, `Prowler`, `Kubescape`, `Trivy`), vulnerability scanning (`OpenVAS / Greenbone`, `Nuclei`), and network IDS/IPS & WAF (`Suricata`, `Zeek`, `CrowdSec`, `SafeLine`) — ideal for SOC analysts, blue teams, and security engineers building sovereign, end-to-end defensive stacks.
+The global **Cybersecurity Operations Center (SOC) & Security Operations** market (spanning SIEM, XDR/EDR, SOAR, and CNAPP) is estimated at **$45B–$55B+ in 2026**, growing at **12%–15% CAGR** as enterprises consolidate telemetry and adopt AI-driven autonomous triage.
 
+The sector is **moderately concentrated at the top yet functionally fragmented**—hyperscalers and platform giants (Microsoft, Cisco/Splunk, Palo Alto Networks, CrowdStrike, Alphabet/Wiz) capture a large share of enterprise spend through bundled suites, while specialized SaaS vendors and vibrant open-source ecosystems (Wazuh, Trivy, Nuclei, Falco) thrive in cloud-native, sovereign, and cost-sensitive deployments.
 
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -55,130 +58,109 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[SentinelOne Singularity](https://sentinelone.com)** | Autonomous AI-powered XDR and SIEM platform delivering real-time endpoint, cloud workload, and identity protection with automated rollback remediation. | Singularity Complete: $179.99/endpoint/yr (5–100 workstations); Commercial: $229.99/endpoint/yr. | No self-serve free tier; 14-to-30-day PoC evaluation trials available via sales or MSSP partners. | $1.00B FY26 revenue |
 | **[Rapid7 InsightIDR & InsightVM](https://rapid7.com)** | Cloud SIEM, XDR, and vulnerability risk management suite built for streamlined SOC threat detection, user behavior analytics (UEBA), and automated response. | InsightVM: ~$1.62–$1.93/asset/mo (500-asset min, ~$9,720/yr); InsightIDR: ~$5.89/asset/mo (500-asset min). | 14-to-30-day free trial for InsightVM and InsightIDR (via registration/sales). | ~$842M FY26E revenue ($860M FY25) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
-
-
-- **[Wazuh](https://github.com)**  
-
-  Leading unified open-source XDR and SIEM platform providing endpoint/cloud agent telemetry, file integrity monitoring (FIM), vulnerability detection, compliance auditing, and active response.
-
-
-
-- **[TheHive](https://github.com)** & **[Cortex](https://github.com)**  
-
-  Scalable open-source Security Incident Response Platform (SIRP) paired with Cortex's observable enrichment engine for collaborative SOC case management and triage.
-
-
-
-- **[Shuffle SOAR](https://github.com)**  
-
-  Open-source Security Orchestration, Automation, and Response (SOAR) platform featuring a visual workflow builder to automate SOC alert triage, enrichment, and containment.
-
-
-
-- **[Velociraptor](https://github.com)**  
-
-  Advanced open-source digital forensics and incident response (DFIR) endpoint monitoring framework allowing SOC teams to hunt across thousands of hosts using VQL queries.
-
-
-
-- **[Falco](https://github.com)**  
-
-  CNCF-graduated cloud-native runtime security engine inspecting Linux kernel syscalls via eBPF to detect container escapes, privilege escalations, and anomalous behavior in real time.
-
-
-
-- **[Suricata](https://github.com)** & **[Zeek](https://github.com)**  
-
-  High-performance open-source network Intrusion Detection/Prevention Systems (IDS/IPS) and deep network security monitors extracting rich protocol logs and threat alerts.
-
-
-
-- **[OpenVAS / Greenbone Vulnerability Management](https://github.com)**  
-
-  Comprehensive open-source vulnerability scanning and exposure management engine (open-source Tenable Nessus alternative) backed by continuously updated NVT feeds.
-
-
-
-- **[Prowler](https://github.com)**  
-
-  Leading open-source Cloud Security Posture Management (CSPM) tool auditing AWS, Azure, GCP, and Kubernetes against CIS, NIST, ISO 27001, PCI-DSS, and SOC 2 benchmarks.
-
-
-
-- **[Trivy](https://github.com)**  
-
+- **[Trivy](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   All-in-one open-source security scanner detecting CVEs, misconfigurations, secrets, and SBOM risks across container images, filesystems, Git repos, and Kubernetes clusters.
 
-
-
-- **[Nuclei (ProjectDiscovery)](https://github.com)**  
-
+- **[Nuclei (ProjectDiscovery)](https://github.com/projectdiscovery/nuclei)** [![GitHub stars](https://img.shields.io/github/stars/projectdiscovery/nuclei?style=social&color=white)](https://github.com/projectdiscovery/nuclei/stargazers)  
   Fast, YAML-template vulnerability and attack-surface scanner enabling SOC and red/blue teams to verify exposed CVEs and misconfigurations across external assets.
 
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+  Horizontally scalable, cost-effective log aggregation system inspired by Prometheus, widely paired with Grafana for high-scale SOC log retention and operational dashboards.
 
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+  SQL-powered operating system instrumentation framework exposing endpoint telemetry (processes, sockets, kernel modules, files) as relational tables for threat hunting.
 
-- **[CrowdSec](https://github.com)**  
-
-  Collaborative, open-source behavioral IPS and WAF engine analyzing logs to block malicious IPs in real time while sharing crowdsourced threat intelligence across peers.
-
-
-
-- **[SafeLine WAF (Chaitin)](https://github.com)**  
-
+- **[SafeLine WAF (Chaitin)](https://github.com/chaitin/SafeLine)** [![GitHub stars](https://img.shields.io/github/stars/chaitin/SafeLine?style=social&color=white)](https://github.com/chaitin/SafeLine/stargazers)  
   Self-hosted, semantic-analysis Web Application Firewall (open-source Cloudflare WAF alternative) protecting web apps and APIs against SQLi, XSS, zero-days, and bot abuse.
 
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  Leading unified open-source XDR and SIEM platform providing endpoint/cloud agent telemetry, file integrity monitoring (FIM), vulnerability detection, compliance auditing, and active response.
 
+- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+  Collaborative, open-source behavioral IPS and WAF engine analyzing logs to block malicious IPs in real time while sharing crowdsourced threat intelligence across peers.
 
-- **[DFIR-IRIS](https://github.com)**  
+- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+  Leading open-source Cloud Security Posture Management (CSPM) tool auditing AWS, Azure, GCP, and Kubernetes against CIS, NIST, ISO 27001, PCI-DSS, and SOC 2 benchmarks.
 
-  Collaborative open-source incident response platform built by DFIR analysts to track timelines, IOCs, compromised assets, and investigation tasks during active breaches.
-
-
-
-- **[Graylog](https://github.com)** & **[OpenSearch Security Analytics](https://github.com)**  
-
-  Scalable open-source log management and SIEM analytics engines featuring native Sigma detection rule support, correlation engines, and alerting pipelines.
-
-
-
-- **[OpenCTI (Filigran)](https://github.com)** & **[MISP](https://github.com)**  
-
-  Foundational open-source Threat Intelligence Platforms (TIP) structuring STIX 2.1 indicators, MITRE ATT&CK TTPs, and automated IOC feeds for SOC tools.
-
-
-
-- **[Kubescape](https://github.com)**  
-
+- **[Kubescape](https://github.com/kubescape/kubescape)** [![GitHub stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
   CNCF-incubating Kubernetes security platform delivering NSA/MITRE hardening posture scans, RBAC attack-path visualization, and eBPF runtime relevancy filtering.
 
-
-
-- **[osquery](https://github.com)** & **[Fleet](https://github.com)**  
-
-  SQL-powered operating system instrumentation framework paired with Fleet's open-source device management and live-query server for cross-platform endpoint visibility.
-
-
-
-- **[Sigma Rules (SigmaHQ)](https://github.com)**  
-
+- **[Sigma Rules (SigmaHQ)](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
   Generic, vendor-agnostic open signature format enabling SOC teams to write detection rules once and transpile them across Wazuh, OpenSearch, Splunk, and Elastic.
 
+- **[OpenCTI (Filigran)](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+  Foundational open-source Threat Intelligence Platform (TIP) structuring STIX 2.1 indicators, MITRE ATT&CK TTPs, and automated IOC feeds for SOC tools.
 
+- **[YARA](https://github.com/VirusTotal/yara)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
+  The pattern-matching Swiss Army knife for malware researchers and SOC analysts to identify, classify, and hunt malware families across files and memory.
 
-### Additional Strong Open-Source Options
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+  CNCF-graduated cloud-native runtime security engine inspecting Linux kernel syscalls via eBPF to detect container escapes, privilege escalations, and anomalous behavior in real time.
 
+- **[Zeek](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
+  Powerful passive open-source network traffic analyzer turning raw packet streams into rich, structured protocol logs for deep SOC threat hunting.
 
+- **[Graylog](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+  Scalable open-source log management and SIEM platform offering centralized log collection, parsing pipelines, alerting, and investigation dashboards.
 
-- **[BloodHound](https://github.com)** for graph-based Active Directory and Azure/Entra ID privilege-escalation attack-path analysis.
+- **[Fleet](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+  Open-source device management and live-query server built on osquery for cross-platform endpoint visibility, vulnerability tracking, and policy enforcement.
 
-- **[YARA](https://github.com)** and **[CAPEv2 Sandbox](https://github.com)** for automated malware classification and dynamic behavioral detonation inside SOC triage workflows.
+- **[Suricata](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+  High-performance, multi-threaded open-source network Intrusion Detection/Prevention System (IDS/IPS) and Network Security Monitoring (NSM) engine.
 
-- **[Grafana](https://github.com)** + **[Grafana Loki](https://github.com)** for high-scale, low-cost security log retention and SOC operational metric dashboards.
+- **[MISP](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+  Open-source Threat Intelligence Sharing Platform for collecting, storing, correlating, and distributing IOCs, threat actor data, and cybersecurity indicators.
 
-- **[Authentik](https://github.com)** and **[Keycloak](https://github.com)** for enforcing Zero Trust SSO, MFA, and identity governance across internal applications.
+- **[OSSEC](https://github.com/ossec/ossec-hids)** [![GitHub stars](https://img.shields.io/github/stars/ossec/ossec-hids?style=social&color=white)](https://github.com/ossec/ossec-hids/stargazers)  
+  Battle-tested open-source Host-based Intrusion Detection System (HIDS) performing log analysis, integrity checking, rootkit detection, and active response.
 
-- Many community **CERT-In / CISA KEV** automated alerting scripts for prioritizing actively exploited vulnerabilities in SOC patching queues.
+- **[Security Onion](https://github.com/Security-Onion-Solutions/securityonion)** [![GitHub stars](https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=social&color=white)](https://github.com/Security-Onion-Solutions/securityonion/stargazers)  
+  Free and open-source Linux distribution for threat hunting, enterprise security monitoring, and log management—integrating Suricata, Zeek, Wazuh, and Kibana/Elastic.
+
+- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+  Advanced open-source digital forensics and incident response (DFIR) endpoint monitoring framework allowing SOC teams to hunt across thousands of hosts using VQL queries.
+
+- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+  Scalable open-source Security Incident Response Platform (SIRP) designed for collaborative SOC case management, alert triage, and observable enrichment.
+
+- **[BloodHound](https://github.com/SpecterOps/BloodHound)** [![GitHub stars](https://img.shields.io/github/stars/SpecterOps/BloodHound?style=social&color=white)](https://github.com/SpecterOps/BloodHound/stargazers)  
+  Graph-based Active Directory and Azure/Entra ID privilege-escalation attack-path analysis tool used by both red and blue teams to harden identity perimeters.
+
+- **[Shuffle SOAR](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+  Open-source Security Orchestration, Automation, and Response (SOAR) platform featuring a visual workflow builder to automate SOC alert triage, enrichment, and containment.
+
+- **[DFIR-IRIS](https://github.com/dfir-iris/iris-web)** [![GitHub stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
+  Collaborative open-source incident response platform built by DFIR analysts to track timelines, IOCs, compromised assets, and investigation tasks during active breaches.
+
+- **[OpenVAS / Greenbone Vulnerability Management](https://github.com/greenbone/gvmd)** [![GitHub stars](https://img.shields.io/github/stars/greenbone/gvmd?style=social&color=white)](https://github.com/greenbone/gvmd/stargazers)  
+  Comprehensive open-source vulnerability scanning and exposure management engine (open-source Tenable Nessus alternative) backed by continuously updated NVT feeds.
+
+- **[OpenSearch Security Analytics](https://github.com/opensearch-project/security-analytics)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/security-analytics?style=social&color=white)](https://github.com/opensearch-project/security-analytics/stargazers)  
+  Open-source SIEM analytics plugin for OpenSearch featuring native Sigma detection rule support, correlation engines, and automated alerting pipelines.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cybersecurity-Operations-Center&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cybersecurity-Operations-Center&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cybersecurity Operations Center**! 🙏
+
+If you found this curated list helpful for your SOC, Blue Team, or security engineering work:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own SOC stack
+- 📢 **Share** it with your security community
+
+You can also support ongoing maintenance and curation by sponsoring on GitHub:  
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
